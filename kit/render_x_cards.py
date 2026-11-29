@@ -6,7 +6,8 @@ AVIACIÓ.cat design system). Needs playwright + a Chromium/Chrome browser.
 
 cards.json = {"date": "30 de novembre de 2026", "cards": [
   {"theme": "clar"|"fosc", "kicker": "Rutes", "title": "...", "lede": "...",
-   "panel": "La ruta", "rows": [["Ruta", "BCN – ERH"], ...], "source": "Vueling"}, ...]}
+   "panel": "La ruta", "rows": [["Ruta", "BCN – ERH"], ...]}, ...]}
+(Sense camp de font: el mitjà és AVIACIÓ.cat.)
 """
 import html, json, os, shutil, sys, asyncio
 
@@ -18,7 +19,7 @@ def build(card, date):
     rows = "".join(f'<span class="l">{e(l)}</span><span class="v">{e(v)}</span>' for l, v in card["rows"])
     for k, v in {"__THEME__": card.get("theme", "clar"), "__KICKER__": e(card["kicker"]), "__DATE__": e(date),
                  "__TITLE__": e(card["title"]), "__LEDE__": e(card["lede"]),
-                 "__PANEL__": e(card["panel"]), "__ROWS__": rows, "__SOURCE__": e(card["source"])}.items():
+                 "__PANEL__": e(card["panel"]), "__ROWS__": rows}.items():
         tpl = tpl.replace(k, v)
     return tpl
 

@@ -12,12 +12,12 @@ import html, json, os, shutil, sys, asyncio
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-def build(card, date, index):
+def build(card, date):
     tpl = open(os.path.join(HERE, "x-card.html"), encoding="utf-8").read()
     e = lambda s: html.escape(str(s), quote=False)
     rows = "".join(f'<span class="l">{e(l)}</span><span class="v">{e(v)}</span>' for l, v in card["rows"])
     for k, v in {"__THEME__": card.get("theme", "clar"), "__KICKER__": e(card["kicker"]), "__DATE__": e(date),
-                 "__INDEX__": e(index), "__TITLE__": e(card["title"]), "__LEDE__": e(card["lede"]),
+                 "__TITLE__": e(card["title"]), "__LEDE__": e(card["lede"]),
                  "__PANEL__": e(card["panel"]), "__ROWS__": rows, "__SOURCE__": e(card["source"])}.items():
         tpl = tpl.replace(k, v)
     return tpl
@@ -55,7 +55,7 @@ def main():
     n = len(data["cards"]); jobs = []
     for i, c in enumerate(data["cards"], 1):
         src = os.path.join(out, f"first-wave-{i}.html")
-        open(src, "w", encoding="utf-8").write(build(c, data["date"], f"{i}/{n}"))
+        open(src, "w", encoding="utf-8").write(build(c, data["date"]))
         jobs.append((src, os.path.join(out, f"first-wave-{i}.png")))
     print(json.dumps(asyncio.run(shoot(jobs)), ensure_ascii=False, indent=1))
 

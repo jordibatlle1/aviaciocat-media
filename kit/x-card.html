@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ca" data-theme="__THEME__">
+<head>
+<meta charset="utf-8">
+<title>First Wave · AVIACIÓ.cat</title>
+<!-- First Wave · plantilla de targeta per a X (1600x900). Valors del sistema de disseny AVIACIÓ.cat. -->
+<style>
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-opsz-normal.woff2) format('woff2');font-weight:200 800;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-ext-opsz-normal.woff2) format('woff2');font-weight:200 800;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Schibsted Grotesk';src:url(fonts/schibsted-grotesk-latin-wght-normal.woff2) format('woff2');font-weight:400 900;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Schibsted Grotesk';src:url(fonts/schibsted-grotesk-latin-ext-wght-normal.woff2) format('woff2');font-weight:400 900;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+[data-theme=clar]{--paper:#f6f3ec;--shade:#ece6da;--ink:#16140f;--muted:#5a554c;--rule:#d3ccbe;--accent:#1d3fd8}
+[data-theme=fosc]{--paper:#141311;--shade:#1f1d19;--ink:#efebe2;--muted:#a9a396;--rule:#3a372f;--accent:#8ea2ff}
+html,body{margin:0}
+.card{width:1600px;height:900px;box-sizing:border-box;padding:72px 80px 56px;background:var(--paper);color:var(--ink);display:flex;flex-direction:column;font-family:Newsreader,Georgia,serif;overflow:hidden}
+.top{height:6px;background:var(--ink);flex:none}
+.head{display:flex;justify-content:space-between;align-items:baseline;margin-top:28px;font-family:'Schibsted Grotesk',Arial,sans-serif}
+.kicker{font-size:26px;line-height:32px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.kicker b{color:var(--ink);font-weight:800}.kicker i{font-style:normal;color:var(--muted);font-weight:500}
+.date{font-size:24px;line-height:32px;font-weight:500;color:var(--muted)}
+.main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:72px;align-items:center;margin-top:24px;min-height:0}
+h1{margin:0;font-size:88px;line-height:92px;font-weight:600;letter-spacing:-.015em;text-wrap:pretty}
+.lede{margin:28px 0 0;font-size:32px;line-height:46px;color:var(--muted);max-width:900px}
+.panel{background:var(--shade);border-top:6px solid var(--ink);padding:28px 36px;font-family:'Schibsted Grotesk',Arial,sans-serif}
+.ptitle{margin:0 0 12px;font-size:20px;line-height:24px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.rows{display:grid;grid-template-columns:minmax(0,1fr) auto;font-variant-numeric:tabular-nums}
+.rows span{padding:14px 0;border-top:2px solid var(--rule);line-height:32px}
+.rows .l{padding-right:16px;font-size:22px;color:var(--muted)}
+.rows .v{font-size:30px;font-weight:600;text-align:right;white-space:nowrap}
+.src{margin:16px 0 0;font-size:18px;line-height:24px;color:var(--muted)}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:28px;padding-top:28px;border-top:2px solid var(--rule);flex:none}
+.logo{height:44px;width:auto;display:block}.logo .ink{fill:var(--ink)}.logo .acc{fill:var(--accent)}
+.url{font-family:'Schibsted Grotesk',Arial,sans-serif;font-size:26px;font-weight:600;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="top"></div>
+<div class="head"><span class="kicker"><b>First Wave</b><i> · </i>__KICKER__</span><span class="date">__DATE__ · __INDEX__</span></div>
+<div class="main">
+<div><h1>__TITLE__</h1><p class="lede">__LEDE__</p></div>
+<div class="panel"><p class="ptitle">__PANEL__</p><div class="rows">__ROWS__</div><p class="src">Font: __SOURCE__</p></div>
+</div>
+<div class="foot"><svg class="logo" viewBox="-25 -1870 12408 1896" role="img" aria-label="AVIACIÓ.cat"><path class="ink" d="M325 -480V-560H1029V-480ZM1465 -85 1621 -35V0H864V-35L1036 -83L572 -1155L634 -1186L216 -81L395 -34V0H-25V-34L128 -84L655 -1437H872ZM1449 -1345 1293 -1395V-1430H2056V-1395L1885 -1347L2370 -275L2302 -244L2684 -1349L2512 -1396V-1430H2925V-1396L2772 -1346L2287 7H2071ZM3695 -35V0H2982V-35L3138 -81V-1350L2982 -1394V-1430H3695V-1395L3540 -1350V-81ZM4095 -480V-560H4799V-480ZM5235 -85 5391 -35V0H4634V-35L4806 -83L4342 -1155L4404 -1186L3986 -81L4165 -34V0H3745V-34L3898 -84L4425 -1437H4642ZM6244 -40Q6306 -40 6363.0 -59.0Q6420 -78 6472 -118L6420 -74L6650 -421H6684L6599 -25Q6491 3 6393.0 14.5Q6295 26 6176 26Q5991 26 5840.0 -21.5Q5689 -69 5580.5 -164.5Q5472 -260 5414.0 -401.0Q5356 -542 5356 -728Q5356 -945 5458.5 -1109.0Q5561 -1273 5744.0 -1364.5Q5927 -1456 6170 -1456Q6258 -1456 6329.0 -1447.5Q6400 -1439 6489 -1419L6401 -1394L6546 -1501H6562L6668 -957L6635 -947L6388 -1332L6466 -1238Q6378 -1324 6304.0 -1354.0Q6230 -1384 6151 -1384Q6069 -1384 5999.5 -1353.0Q5930 -1322 5878.0 -1252.5Q5826 -1183 5797.0 -1068.5Q5768 -954 5768 -786Q5768 -618 5805.5 -480.5Q5843 -343 5908.5 -244.5Q5974 -146 6060.0 -93.0Q6146 -40 6244 -40ZM7526 -35V0H6813V-35L6969 -81V-1350L6813 -1394V-1430H7526V-1395L7371 -1350V-81ZM8427 -1456Q8586 -1456 8720.5 -1404.0Q8855 -1352 8953.5 -1256.0Q9052 -1160 9106.5 -1027.5Q9161 -895 9161 -734Q9161 -567 9104.0 -428.0Q9047 -289 8942.5 -187.0Q8838 -85 8697.5 -29.5Q8557 26 8389 26Q8230 26 8095.5 -26.0Q7961 -78 7862.0 -174.0Q7763 -270 7708.5 -403.0Q7654 -536 7654 -697Q7654 -863 7711.5 -1002.5Q7769 -1142 7873.0 -1243.5Q7977 -1345 8118.5 -1400.5Q8260 -1456 8427 -1456ZM8423 -47Q8521 -47 8595.5 -107.5Q8670 -168 8712.0 -300.0Q8754 -432 8754 -646Q8754 -885 8711.0 -1049.0Q8668 -1213 8587.0 -1298.5Q8506 -1384 8393 -1384Q8296 -1384 8221.0 -1323.0Q8146 -1262 8103.5 -1130.5Q8061 -999 8061 -784Q8061 -546 8104.0 -381.5Q8147 -217 8228.0 -132.0Q8309 -47 8423 -47ZM9422 -286Q9480 -286 9515.0 -251.5Q9550 -217 9550 -162Q9550 -111 9526.5 -70.0Q9503 -29 9461.5 -4.5Q9420 20 9369 20Q9310 20 9275.0 -14.0Q9240 -48 9240 -104Q9240 -155 9264.0 -196.0Q9288 -237 9329.0 -261.5Q9370 -286 9422 -286ZM10318 -1004Q10242 -1004 10174.0 -943.5Q10106 -883 10053.0 -783.0Q10000 -683 9970.0 -563.0Q9940 -443 9940 -323Q9940 -219 9975.5 -173.5Q10011 -128 10085 -128Q10140 -128 10196.0 -154.0Q10252 -180 10308.5 -240.5Q10365 -301 10421 -405L10433 -404Q10370 -239 10302.0 -146.5Q10234 -54 10161.0 -16.0Q10088 22 10004 22Q9869 22 9797.0 -53.0Q9725 -128 9725 -265Q9725 -417 9773.5 -557.0Q9822 -697 9908.0 -807.5Q9994 -918 10107.0 -982.0Q10220 -1046 10348 -1046Q10461 -1046 10510.0 -1003.5Q10559 -961 10559 -898Q10559 -845 10523.0 -806.0Q10487 -767 10426 -767Q10376 -767 10359.0 -794.0Q10342 -821 10360 -889Q10378 -958 10367.5 -981.0Q10357 -1004 10318 -1004ZM11074 -74 11197 -453 11209 -452Q11117 -308 11044.5 -216.0Q10972 -124 10913.5 -72.0Q10855 -20 10805.0 1.0Q10755 22 10708 22Q10652 22 10608.5 -1.0Q10565 -24 10540.0 -67.5Q10515 -111 10515 -173Q10515 -282 10553.0 -401.5Q10591 -521 10657.0 -634.5Q10723 -748 10806.5 -840.5Q10890 -933 10981.5 -988.0Q11073 -1043 11163 -1043Q11222 -1043 11275.5 -1007.5Q11329 -972 11368 -899L11359 -872Q11334 -922 11301.0 -941.0Q11268 -960 11227 -960Q11166 -960 11099.5 -912.5Q11033 -865 10969.5 -786.0Q10906 -707 10855.5 -611.0Q10805 -515 10774.5 -418.5Q10744 -322 10744 -238Q10744 -178 10768.0 -154.0Q10792 -130 10833 -130Q10860 -130 10894.5 -145.0Q10929 -160 10972.5 -196.5Q11016 -233 11069.5 -296.0Q11123 -359 11186 -455L11346 -917L11383 -1024H11587L11274 -93L11251 -127Q11282 -122 11327.0 -140.5Q11372 -159 11430.5 -207.5Q11489 -256 11560 -339L11570 -332Q11447 -135 11342.5 -56.5Q11238 22 11156 22Q11103 22 11081.0 -4.0Q11059 -30 11074 -74ZM11744 -967 11761 -1024H12383L12370 -967ZM11926 -284Q11915 -252 11909.5 -231.0Q11904 -210 11902.0 -197.0Q11900 -184 11900 -174Q11900 -155 11911.5 -146.5Q11923 -138 11946 -138Q11970 -138 12006.0 -153.0Q12042 -168 12095.5 -214.0Q12149 -260 12224 -350L12234 -342Q12156 -222 12091.5 -150.0Q12027 -78 11974.0 -40.5Q11921 -3 11877.0 9.5Q11833 22 11797 22Q11747 22 11711.0 -7.0Q11675 -36 11675 -107Q11675 -130 11682.0 -172.0Q11689 -214 11718 -301L12041 -1284H12254Z"/><path class="acc" d="M8370 -1544 8484 -1870H8737V-1861L8409 -1544Z"/></svg><span class="url">aviacio.cat</span></div>
+</div>
+</body>
+</html>

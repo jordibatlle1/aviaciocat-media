@@ -1,0 +1,22 @@
+{
+ "section": "Cold Start",
+ "date": "1 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Indústria",
+   "title": "Martorell suspèn un altre torn de la línia elèctrica per falta de bateries",
+   "lede": "SEAT va anul·lar divendres el torn de nit de la línia 1, on es fan el CUPRA Raval i el Volkswagen ID. Polo. Les cel·les de bateria arriben de la Xina i una incidència logística les ha retingut.",
+   "panel": "Martorell",
+   "rows": [["Línia 1", "Raval i ID. Polo"], ["Cotxes al dia", "2.210"], ["Elèctrics al dia", "880"], ["Comandes Raval", "més de 60.000"]]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Zona Franca",
+   "title": "Chery vol que la Zona Franca pugui fer més de 200.000 cotxes l'any",
+   "lede": "Xu Jiangsheng, vicepresident de Chery International i conseller d'Ebro, situa l'objectiu el 2030. La planta, l'antiga Nissan, va fabricar una mica més de 17.000 cotxes el 2025.",
+   "panel": "La planta d'Ebro",
+   "rows": [["2025", "més de 17.000"], ["Previsió 2026", "26.000-29.000"], ["Capacitat 2027", "100.000"], ["Objectiu 2030", "més de 200.000"]]
+  }
+ ]
+}

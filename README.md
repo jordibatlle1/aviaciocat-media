@@ -6,3 +6,12 @@ Imatges de les targetes First Wave d'AVIACIÓ.cat (1600 × 900 px).
 - `kit/`: la plantilla (`x-card.html`), el renderitzador (`render_x_cards.py`) i les tipografies Newsreader i Schibsted Grotesk (llicència SIL OFL).
 
 Ús: `python3 kit/render_x_cards.py cards.json SORTIDA`
+
+## ELMOTOR.cat (Cold Start)
+
+Les targetes Cold Start d'ELMOTOR.cat, del mateix grup, fan servir aquest repositori fins que tinguin el seu.
+
+- `elmotor/cold-start/AAAA-MM-DD/<slug>.png`: les targetes de cada dia, amb el `cards.json` que les ha generat. A `elmotor/cold-start/exemple/` hi ha un exemple.
+- `elmotor/kit/`: la plantilla d'ELMOTOR.cat (`x-card.html`), el renderitzador (`render_x_cards.py`, amb el camp `section` al JSON) i les mateixes tipografies.
+
+Ús: `python3 elmotor/kit/render_x_cards.py cards.json SORTIDA`

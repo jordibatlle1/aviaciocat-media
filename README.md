@@ -9,6 +9,6 @@ Imatges de les targetes First Wave d'AVIACIÓ.cat (1600 × 900 px).
 
 ## ELMOTOR.cat (Cold Start)
 
-Les targetes Cold Start d'ELMOTOR.cat, del mateix grup, viuen en aquest repositori, però a la branca `elmotor`, perquè la tasca diària de Cold Start i la de First Wave no es trepitgin. La rama `main` és només d'AVIACIÓ.cat.
+Les targetes Cold Start d'ELMOTOR.cat, del mateix grup, viuen en aquest repositori, però a la branca `elmotor`, perquè la tasca diària de Cold Start i la de First Wave no es trepitgin. La branca `main` és només d'AVIACIÓ.cat.
 
 - A la branca `elmotor`: `elmotor/kit/` (plantilla, renderitzador i tipografies) i `elmotor/cold-start/AAAA-MM-DD/` (les targetes de cada dia amb el seu `cards.json`).

@@ -1,0 +1,56 @@
+{
+ "section": "Cold Start",
+ "date": "1 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Ajuts",
+   "title": "La llista d'espera del programa Auto+ ja suma 26,89 milions d'euros",
+   "lede": "Les sol·licituds d'ajut per comprar cotxes electrificats ja superen en un 7,7% el pressupost per a particulars. Catalunya en fa el 17,09%, la segona comunitat després de Madrid.",
+   "panel": "El programa Auto+",
+   "rows": [
+    [
+     "Sol·licituds",
+     "119.148"
+    ],
+    [
+     "Import demanat",
+     "376,89 milions"
+    ],
+    [
+     "Pressupost",
+     "350 milions"
+    ],
+    [
+     "Catalunya",
+     "17,09% del total"
+    ]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Competició",
+   "title": "Marc Márquez s'acomiadarà de l'afició al Circuit el 12 de desembre",
+   "lede": "El pilot de Cervera, que es retira amb deu títols mundials, farà la festa a la recta principal del circuit de Montmeló. A Cervera hi haurà un acte més privat i institucional.",
+   "panel": "Marc Márquez",
+   "rows": [
+    [
+     "Títols mundials",
+     "10"
+    ],
+    [
+     "Categoria reina",
+     "8"
+    ],
+    [
+     "Última cursa",
+     "Segon a Xest"
+    ],
+    [
+     "Festa",
+     "12 de desembre"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{"date": "1 de desembre de 2026", "cards": [
+ {"theme": "clar", "kicker": "Aeroports",
+  "title": "L'aeroport de Reus estrenarà el 2027 una connexió directa amb Budapest",
+  "lede": "El touroperador hongarès IBUSZ programarà un vol xàrter cada dijous entre el 10 de juny i el 23 de setembre, que es vendrà en paquets amb allotjament a la Costa Daurada.",
+  "panel": "La ruta",
+  "rows": [["Destinació", "Budapest"], ["Primer vol", "10 de juny"], ["Freqüència", "Cada dijous"], ["Touroperador", "IBUSZ"]]},
+ {"theme": "fosc", "kicker": "Indústria i tecnologia",
+  "title": "Skyway trasllada de Sabadell a Castelldefels la formació de controladors aeris",
+  "lede": "El nou centre és al campus de la UPC, al costat del Canal Olímpic, i té simuladors per a les habilitacions de torre, aproximació i ruta.",
+  "panel": "El centre",
+  "rows": [["Espai propi", "206 m²"], ["Alumnes", "+37% en un any"], ["Ja formats", "Més de 400"], ["Certificació", "AESA 2018"]]}
+]}

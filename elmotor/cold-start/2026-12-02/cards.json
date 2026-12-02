@@ -1,0 +1,19 @@
+{
+ "section": "Cold Start",
+ "date": "2 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Mercat",
+   "title": "Les vendes de cotxes nous pugen un 5,2% al novembre a Catalunya",
+   "lede": "Es van matricular 13.433 turismes, i 11.457 eren electrificats o de combustibles alternatius. Els de benzina van caure un 40,6% i els dièsel, un 52%.",
+   "panel": "El novembre",
+   "rows": [
+    ["Turismes", "13.433 (+5,2%)"],
+    ["Alternatius", "11.457 (+22%)"],
+    ["Benzina", "1.842 (-40,6%)"],
+    ["Dièsel", "134 (-52%)"]
+   ]
+  }
+ ]
+}

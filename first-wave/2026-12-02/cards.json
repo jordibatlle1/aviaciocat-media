@@ -1,0 +1,12 @@
+{"date": "2 de desembre de 2026", "cards": [
+ {"theme": "clar", "kicker": "Aeroports",
+  "title": "La vaga dels vigilants de seguretat del Prat arrenca aquesta setmana",
+  "lede": "CSIF convoca aturades fins al 7 de gener als filtres de seguretat que I-SEC gestiona per encàrrec d'AENA. Dimarts encara no s'havien fet públics els serveis mínims.",
+  "panel": "La vaga",
+  "rows": [["Empresa", "I-SEC"], ["Sindicat", "CSIF"], ["Lot afectat", "Lot 4"], ["Fins al", "7 de gener"]]},
+ {"theme": "fosc", "kicker": "Aerolínies",
+  "title": "Air Nostrum repetirà la ruta Girona-Palma i obrirà la de Menorca",
+  "lede": "La franquícia regional d'Iberia programa 98 vols entre l'aeroport de Girona i les Balears per a l'estiu del 2027, amb gairebé 7.000 places. Els bitllets ja són a la venda.",
+  "panel": "Els vols",
+  "rows": [["Palma", "70 vols"], ["Menorca", "28 vols"], ["Total", "98 vols"], ["Avió", "ATR 72"]]}
+]}

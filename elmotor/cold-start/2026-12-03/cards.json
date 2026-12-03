@@ -1,0 +1,31 @@
+{
+ "section": "Cold Start",
+ "date": "3 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Competició",
+   "title": "El Circuit posa a la venda les entrades de la IndyCar",
+   "lede": "La cursa de la categoria nord-americana serà del 16 al 18 de juliol del 2027 a Montmeló. Els abonaments de tres dies costen des de 95 € i hi haurà una grada per als seguidors d'Àlex Palou.",
+   "panel": "Les entrades",
+   "rows": [
+    [
+     "Dates",
+     "16-18 de juliol"
+    ],
+    [
+     "El Mirador",
+     "des de 95 €"
+    ],
+    [
+     "Recta Principal",
+     "des de 115 €"
+    ],
+    [
+     "L'Estadi",
+     "des de 145 €"
+    ]
+   ]
+  }
+ ]
+}

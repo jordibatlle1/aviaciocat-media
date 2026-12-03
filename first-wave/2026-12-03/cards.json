@@ -1,0 +1,12 @@
+{"date": "3 de desembre de 2026", "cards": [
+ {"theme": "clar", "kicker": "Aerolínies",
+  "title": "Aeroitalia volarà entre Roma i Barcelona tot l'any a partir del març",
+  "lede": "La companyia italiana ha posat a la venda 16 rutes noves des de Roma-Fiumicino per al 2027. La de Barcelona començarà el 26 de març, amb sis o set vols setmanals.",
+  "panel": "La ruta",
+  "rows": [["Ruta", "Roma-Barcelona"], ["Inici", "26 de març"], ["Vols setmanals", "6 o 7"], ["Rutes noves", "16"]]},
+ {"theme": "fosc", "kicker": "Aerolínies",
+  "title": "Andorra Airlines entra en concurs sense haver obert les rutes anunciades",
+  "lede": "Un jutjat mercantil de Barcelona ha declarat el concurs necessari de la companyia, creada el 2015 per volar des de l'aeroport de la Seu d'Urgell. Fa anys que no té activitat.",
+  "panel": "El concurs",
+  "rows": [["Jutjat", "Mercantil 4"], ["Aeroport", "Andorra-La Seu"], ["Petició", "Juliol de 2024"], ["Fundada", "2015"]]}
+]}

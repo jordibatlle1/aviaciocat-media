@@ -1,14 +1,14 @@
-"""Targetes de X d'ELMOTOR.cat (1600x900 PNG) a partir d'un fitxer JSON.
+"""Targetes de X de CONDUCCIÓ.cat (1600x900 PNG) a partir d'un fitxer JSON.
 Mateix format que les First Wave d'AVIACIÓ.cat; el nom de la secció va al JSON.
 
 Ús: python3 render_x_cards.py cards.json CARPETA_DE_SORTIDA
 Necessita, al costat d'aquest script: x-card.html i fonts/ (els sis woff2 del
-sistema de disseny ELMOTOR.cat). Necessita playwright i un Chromium o Chrome.
+sistema de disseny CONDUCCIÓ.cat). Necessita playwright i un Chromium o Chrome.
 
 cards.json = {"section": "Cold Start", "date": "1 de desembre de 2026", "cards": [
   {"theme": "clar"|"fosc", "kicker": "Indústria", "title": "...", "lede": "...",
    "panel": "La línia 1", "rows": [["Models", "Raval i ID. Polo"], ...]}, ...]}
-(Sense camp de font: el mitjà és ELMOTOR.cat.)
+(Sense camp de font: el mitjà és CONDUCCIÓ.cat.)
 """
 import html, json, os, re, shutil, sys, asyncio
 

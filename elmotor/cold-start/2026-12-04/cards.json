@@ -1,0 +1,19 @@
+{
+ "section": "Cold Start",
+ "date": "4 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Mobilitat",
+   "title": "Trànsit preveu 560.000 sortides de l'àrea de Barcelona pel pont de desembre",
+   "lede": "L'operació sortida comença aquest divendres a les 12.00 h. Dimarts, per a la tornada, Trànsit obrirà carrils addicionals a l'AP-7 en direcció a Barcelona.",
+   "panel": "El pont",
+   "rows": [
+    ["Sortides", "560.000 vehicles"],
+    ["Tornada", "250.000 vehicles"],
+    ["Agents", "2.066"],
+    ["Controls", "1.187"]
+   ]
+  }
+ ]
+}

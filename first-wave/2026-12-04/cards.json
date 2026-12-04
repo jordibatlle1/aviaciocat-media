@@ -1,0 +1,12 @@
+{"date": "4 de desembre de 2026", "cards": [
+ {"theme": "clar", "kicker": "Aeroports",
+  "title": "La vaga de seguretat del Prat comença amb serveis mínims del 90%",
+  "lede": "Els vigilants dels filtres que I-SEC gestiona per encàrrec d'AENA estan cridats a la vaga del 4 de desembre al 7 de gener. Els serveis mínims són del 90%, segons la Delegació del Govern.",
+  "panel": "La vaga",
+  "rows": [["Inici", "4 de desembre"], ["Final", "7 de gener"], ["Serveis mínims", "90%"], ["Convoca", "CSIF"]]},
+ {"theme": "fosc", "kicker": "Indústria",
+  "title": "Una empresa aranesa vol operar rutes de drons de càrrega el 2030",
+  "lede": "Cargo Drone Solutions, l'antiga Pirineos Drone, vol tenir una aerolínia de mercaderies amb drons i rutes regulars. Ja té l'autorització d'AESA per volar fora de l'abast visual del pilot.",
+  "panel": "El projecte",
+  "rows": [["Rutes regulars", "2030"], ["Autorització", "SAIL III"], ["Part d'Aggity", "40%"], ["Càrrega futura", "200 quilos"]]}
+]}

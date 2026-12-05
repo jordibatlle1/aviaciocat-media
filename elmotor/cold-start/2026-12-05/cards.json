@@ -1,0 +1,19 @@
+{
+ "section": "Cold Start",
+ "date": "5 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Mobilitat",
+   "title": "El Govern congela un any les noves llicències interurbanes de VTC",
+   "lede": "El decret llei també allarga un any la validesa de les autoritzacions urbanes, a l'espera de la nova llei del sector. Queden aturades 22.544 sol·licituds.",
+   "panel": "Els VTC",
+   "rows": [
+    ["Interurbanes", "4.258 vigents"],
+    ["També urbanes", "934"],
+    ["Sol·licituds", "22.544 aturades"],
+    ["Pròrroga", "Un any"]
+   ]
+  }
+ ]
+}

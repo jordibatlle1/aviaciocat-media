@@ -1,0 +1,55 @@
+{
+ "date": "5 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aeroports",
+   "title": "La vaga de seguretat omple de cues la T1 del Prat",
+   "lede": "El primer dia d'aturades als filtres de la terminal 1 va obligar a obrir un accés alternatiu. La vaga continua avui i el dimarts 8, i les parts tornen a la mediació l'11 de desembre.",
+   "panel": "La vaga",
+   "rows": [
+    [
+     "Treballadors",
+     "Prop de 600"
+    ],
+    [
+     "Serveis mínims",
+     "90%"
+    ],
+    [
+     "Mediació",
+     "11 de desembre"
+    ],
+    [
+     "Pot durar fins",
+     "7 de gener"
+    ]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Actualitat",
+   "title": "Enaire rebaixarà un 4% les tarifes de ruta el 2027",
+   "lede": "La tarifa unitària que paguen les aerolínies per travessar l'espai aeri de la Península i les Balears, Catalunya inclosa, baixarà de 71,30 a 68,46 euros.",
+   "panel": "Les tarifes",
+   "rows": [
+    [
+     "Rebaixa",
+     "4%"
+    ],
+    [
+     "Any",
+     "2027"
+    ],
+    [
+     "Aproximació",
+     "Sense canvis"
+    ],
+    [
+     "Aprovació",
+     "Eurocontrol"
+    ]
+   ]
+  }
+ ]
+}

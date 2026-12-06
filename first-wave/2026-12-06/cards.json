@@ -1,0 +1,55 @@
+{
+ "date": "6 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Indústria i tecnologia",
+   "title": "L'aeroport d'Alguaire acollirà set empreses emergents europees",
+   "lede": "Cinc treballen amb hidrogen o combustibles sostenibles i dues, amb drons i intel·ligència artificial. Tindran espai a la torre de control i algunes provaran la tecnologia a l'aeroport.",
+   "panel": "El viver",
+   "rows": [
+    [
+     "Candidatures",
+     "Més de 50"
+    ],
+    [
+     "Preselecció",
+     "Unes 17"
+    ],
+    [
+     "Seleccionades",
+     "7"
+    ],
+    [
+     "Països",
+     "6"
+    ]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Aeroports",
+   "title": "El sector turístic demana vols tot l'any a l'aeroport de Reus",
+   "lede": "La patronal d'hostaleria i turisme de Tarragona i les Terres de l'Ebre ho va reclamar en la seva gala anual, celebrada a la terminal, que de novembre a març no té vols comercials.",
+   "panel": "L'aeroport",
+   "rows": [
+    [
+     "Gener a octubre",
+     "1.434.634"
+    ],
+    [
+     "Creixement",
+     "7,8%"
+    ],
+    [
+     "Hivern",
+     "Sense vols"
+    ],
+    [
+     "Assistents",
+     "Més de 350"
+    ]
+   ]
+  }
+ ]
+}

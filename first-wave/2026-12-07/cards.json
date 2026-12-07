@@ -1,0 +1,31 @@
+{
+ "date": "7 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aeroports",
+   "title": "La vaga de seguretat del Prat es reprèn dimarts",
+   "lede": "Els vigilants dels filtres tornen a parar el 8 de desembre, l'últim dia del pont, després de rebutjar l'última oferta d'I-SEC. Sense acord, preveuen aturades del 21 de desembre al 7 de gener.",
+   "panel": "La vaga",
+   "rows": [
+    ["Pròxima aturada", "8 de desembre"],
+    ["Vigilants", "Uns 600"],
+    ["Serveis mínims", "90%"],
+    ["Operacions pont", "4.454"]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Aviació general i esportiva",
+   "title": "Mor un pilot veí de Barcelona en un accident d'avioneta a Benavarri",
+   "lede": "L'aparell va caure dissabte en enlairar-se de l'aeròdrom d'aquest municipi de la Ribagorça. La boira densa va endarrerir més de tres hores la localització de les restes.",
+   "panel": "L'accident",
+   "rows": [
+    ["Avís al 112", "13.13 h"],
+    ["Restes trobades", "16.35 h"],
+    ["Ocupants", "Només el pilot"],
+    ["Pista", "800 metres"]
+   ]
+  }
+ ]
+}

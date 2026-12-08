@@ -1,0 +1,31 @@
+{
+ "date": "8 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Actualitat",
+   "title": "La fallida d'Eliance deixa sense helicòpters els Mossos fins al gener",
+   "lede": "Els dos aparells de la policia catalana i el dels Agents Rurals no volen des que l'operadora va perdre la llicència, el 4 de desembre. Una altra empresa assumirà el servei dels Mossos l'1 de gener.",
+   "panel": "Els helicòpters",
+   "rows": [
+    ["Sense llicència", "4 de desembre"],
+    ["Mossos", "2 Airbus EC135"],
+    ["Agents Rurals", "1 helicòpter"],
+    ["Nova operadora", "1 de gener"]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Aeroports",
+   "title": "Els residents balears tindran descompte des del primer vol a la Seu",
+   "lede": "El Govern d'Andorra diu que la rebaixa del 75% s'aplicarà a la ruta de Palma des de l'1 de gener, quan Chalair rellevi Air Nostrum. Les agències de les Illes encara no sabien com funcionaria.",
+   "panel": "La ruta",
+   "rows": [
+    ["Descompte", "75%"],
+    ["Primer vol", "1 de gener"],
+    ["Tarifa a Palma", "55 euros"],
+    ["Aerolínia", "Chalair"]
+   ]
+  }
+ ]
+}

@@ -1,7 +1,56 @@
-{"section": "Cold Start", "date": "9 de desembre de 2026", "cards": [
-  {"theme": "clar", "kicker": "Mercat",
+{
+ "section": "Cold Start",
+ "date": "9 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Mercat",
    "title": "Els antics cotxes patrulla dels Mossos es venen des de 5.000 euros",
    "lede": "Són SEAT Arona i Ateca que la Generalitat va tenir en rènting entre el 2020 i el 2025. Una empresa de Barberà del Vallès els ven amb la ITV en vigor per entre 5.000 i 12.000 euros.",
    "panel": "Els cotxes",
-   "rows": [["Models", "Arona i Ateca"], ["Preu", "5.000-12.000 €"], ["Quilometratge", "100.000-400.000"], ["Rènting", "2020-2025"]]}
-]}
+   "rows": [
+    [
+     "Models",
+     "Arona i Ateca"
+    ],
+    [
+     "Preu",
+     "5.000-12.000 €"
+    ],
+    [
+     "Quilometratge",
+     "100.000-400.000"
+    ],
+    [
+     "Rènting",
+     "2020-2025"
+    ]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Mobilitat",
+   "title": "La tornada del pont de desembre registra un 54% menys de retencions",
+   "lede": "Fins a les 20.00 h de dimarts havien tornat a l'àrea metropolitana de Barcelona uns 191.000 vehicles. El pic de cues va ser de 39 km, cap a les 18.30 h; l'any passat va arribar als 108 km.",
+   "panel": "La tornada",
+   "rows": [
+    [
+     "Fins a 20.00 h",
+     "191.000 vehicles"
+    ],
+    [
+     "Previsió",
+     "250.000 vehicles"
+    ],
+    [
+     "Pic de cues",
+     "39 km (18.30 h)"
+    ],
+    [
+     "Pic del 2025",
+     "108 km"
+    ]
+   ]
+  }
+ ]
+}

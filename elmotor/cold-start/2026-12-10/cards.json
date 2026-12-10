@@ -1,0 +1,31 @@
+{
+ "section": "Cold Start",
+ "date": "10 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Segona mà",
+   "title": "Els Mossos investiguen una xarxa que matriculava cotxes robats a França",
+   "lede": "Un home de 52 anys ha estat detingut a Sant Feliu de Llobregat i vuit persones més estan investigades. El grup feia passar la ITV als vehicles per obtenir-ne la fitxa tècnica i matricular-los.",
+   "panel": "La xarxa",
+   "rows": [
+    [
+     "Detingut",
+     "Home de 52 anys"
+    ],
+    [
+     "Investigats",
+     "8 persones més"
+    ],
+    [
+     "De França",
+     "8 cotxes robats"
+    ],
+    [
+     "D'Itàlia",
+     "1 cotxe robat"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "date": "10 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aeroports",
+   "title": "CSIF acusa I-SEC d'esquirolatge a la vaga de seguretat del Prat",
+   "lede": "El sindicat denuncia que directius i personal d'oficina han fet feina dels vigilants als filtres de l'aeroport. Divendres, la Generalitat reuneix de nou les dues parts per intentar evitar la vaga de Nadal.",
+   "panel": "La vaga",
+   "rows": [
+    [
+     "Vigilants",
+     "Prop de 600"
+    ],
+    [
+     "Serveis mínims",
+     "90%"
+    ],
+    [
+     "Mediació",
+     "11 de desembre"
+    ],
+    [
+     "Vaga de Nadal",
+     "18 dies"
+    ]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Aerolínies",
+   "title": "Vueling permet canviar l'hora del vol el mateix dia des de Barcelona",
+   "lede": "El servei, anomenat Flex, de moment funciona en quatre rutes i només amb les tarifes Fly Pro Flex i Fly Grande Flex.",
+   "panel": "El servei",
+   "rows": [
+    [
+     "Canvi d'horari",
+     "Sense cost"
+    ],
+    [
+     "Rutes",
+     "4 des del Prat"
+    ],
+    [
+     "Vols a Màlaga",
+     "7 a 8 al dia"
+    ],
+    [
+     "Tarifes Flex",
+     "Pro i Grande"
+    ]
+   ]
+  }
+ ]
+}

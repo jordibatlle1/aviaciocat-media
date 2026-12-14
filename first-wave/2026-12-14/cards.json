@@ -8,10 +8,47 @@
    "lede": "El comitè del lot 5 d'I-SEC, el de vigilància de les instal·lacions, crida a parar a partir del 21 de desembre. La primera mediació va acabar sense acord i dimarts n'hi ha una altra.",
    "panel": "La vaga",
    "rows": [
-    ["Servei", "Vigilància"],
-    ["Inici", "21 de desembre"],
-    ["Durada", "Indefinida"],
-    ["Mediació", "15 de desembre"]
+    [
+     "Servei",
+     "Vigilància"
+    ],
+    [
+     "Inici",
+     "21 de desembre"
+    ],
+    [
+     "Durada",
+     "Indefinida"
+    ],
+    [
+     "Mediació",
+     "15 de desembre"
+    ]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Actualitat",
+   "title": "Mor Pasqual Maragall, que defensava un Prat transoceànic",
+   "lede": "L'expresident de la Generalitat i alcalde de la Barcelona olímpica va morir diumenge als 85 anys. Va defensar que els aeroports eren estratègics i que la Generalitat havia de tenir veu al Prat.",
+   "panel": "La trajectòria",
+   "rows": [
+    [
+     "Alcalde",
+     "1982-1997"
+    ],
+    [
+     "President",
+     "2003-2006"
+    ],
+    [
+     "Pla Delta",
+     "Abril de 1994"
+    ],
+    [
+     "Tercera pista",
+     "Setembre 2004"
+    ]
    ]
   }
  ]

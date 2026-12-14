@@ -1,0 +1,18 @@
+{
+ "date": "14 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aeroports",
+   "title": "Els vigilants de les instal·lacions del Prat convoquen vaga indefinida per Nadal",
+   "lede": "El comitè del lot 5 d'I-SEC, el de vigilància de les instal·lacions, crida a parar a partir del 21 de desembre. La primera mediació va acabar sense acord i dimarts n'hi ha una altra.",
+   "panel": "La vaga",
+   "rows": [
+    ["Servei", "Vigilància"],
+    ["Inici", "21 de desembre"],
+    ["Durada", "Indefinida"],
+    ["Mediació", "15 de desembre"]
+   ]
+  }
+ ]
+}

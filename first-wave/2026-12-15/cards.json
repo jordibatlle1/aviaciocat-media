@@ -1,0 +1,31 @@
+{
+ "date": "15 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aeroports",
+   "title": "El Prat perd passatgers al novembre per primer cop des del 2021",
+   "lede": "L'aeroport va tenir 4.014.341 passatgers, un 5,7% menys que fa un any. Fonts d'AENA ho atribueixen a les obres que van deixar el Prat amb una sola pista durant onze dies.",
+   "panel": "El novembre",
+   "rows": [
+    ["Passatgers", "4.014.341"],
+    ["Variació", "−5,7%"],
+    ["Operacions", "25.204"],
+    ["Pista única", "11 dies"]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Aeroports",
+   "title": "Girona perd passatgers per vuitè mes i Reus ja supera el 2025",
+   "lede": "L'aeroport gironí va tancar el novembre amb 32.062 viatgers, un 20,4% menys que fa un any. El de Reus ja té gairebé 100.000 passatgers més que en tot el 2025.",
+   "panel": "Els passatgers",
+   "rows": [
+    ["Girona novembre", "32.062"],
+    ["Variació", "−20,4%"],
+    ["Reus 2026", "1.436.239"],
+    ["Reus 2025", "1.336.826"]
+   ]
+  }
+ ]
+}

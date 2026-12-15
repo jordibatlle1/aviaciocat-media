@@ -1,0 +1,19 @@
+{
+ "section": "Cold Start",
+ "date": "15 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Seguretat viària",
+   "title": "Trànsit fa controls d'alcohol i drogues fins al 20 de desembre",
+   "lede": "Els Mossos i les policies locals fan proves aleatòries a qualsevol hora. L'any passat, la campanya va acabar amb 764 denúncies per alcoholèmia i 356 positius en drogues.",
+   "panel": "La campanya",
+   "rows": [
+    ["Fins al", "20 de desembre"],
+    ["Controls", "Aleatoris"],
+    ["Alcohol (2025)", "764 denúncies"],
+    ["Drogues (2025)", "356 positius"]
+   ]
+  }
+ ]
+}

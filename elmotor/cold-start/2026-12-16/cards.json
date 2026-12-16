@@ -1,0 +1,31 @@
+{
+ "section": "Cold Start",
+ "date": "16 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Indústria",
+   "title": "L'automoció catalana calcula que el «Made in Europe» suposaria 1.000 llocs",
+   "lede": "Si la UE exigeix el 75% de components europeus que han votat tres comissions de l'Eurocambra, caldrien entre 950 i 1.000 llocs directes més, segons un estudi per al clúster català del sector.",
+   "panel": "L'estudi",
+   "rows": [
+    [
+     "Contingut UE",
+     "del 61 al 63,1%"
+    ],
+    [
+     "Amb el 70%",
+     "570-600 llocs"
+    ],
+    [
+     "Amb el 75%",
+     "950-1.000 llocs"
+    ],
+    [
+     "Martorell 2025",
+     "470.347 vehicles"
+    ]
+   ]
+  }
+ ]
+}

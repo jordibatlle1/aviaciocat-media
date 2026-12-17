@@ -1,0 +1,19 @@
+{
+ "section": "Cold Start",
+ "date": "17 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Mercat",
+   "title": "Els elèctrics purs arriben al 25,7% de les matriculacions catalanes",
+   "lede": "Amb els híbrids endollables, els electrificats van ser el 40% del mercat català al novembre. El Govern aprofita les dades per desplegar una campanya a favor de l'elèctric.",
+   "panel": "El mercat",
+   "rows": [
+    ["Elèctrics purs", "25,7% (nov.)"],
+    ["Electrificats", "40% (nov.)"],
+    ["Elèctrics", "23.442 (2026)"],
+    ["Endollables", "16.998 (2026)"]
+   ]
+  }
+ ]
+}

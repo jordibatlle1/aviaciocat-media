@@ -1,0 +1,31 @@
+{
+ "date": "17 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aeroports",
+   "title": "Un ciberatac a AENA exposa dades de clients dels aparcaments",
+   "lede": "AENA va detectar dilluns un accés no autoritzat a diversos sistemes, entre els quals el de reserves d'aparcament que fan servir els usuaris del Prat. Els aeroports funcionen amb normalitat.",
+   "panel": "L'incident",
+   "rows": [
+    ["Detecció", "14 de desembre"],
+    ["Sistema afectat", "Aena Parking"],
+    ["Afectats", "Per determinar"],
+    ["Operativa", "Normal"]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Aeroports",
+   "title": "L'aeroport de Reus estrenarà set rutes noves el 2027",
+   "lede": "Ryanair hi afegeix Edimburg i Newcastle, i Transavia hi recupera Amsterdam. Entre gener i novembre, l'aeroport ha sumat 1.436.239 passatgers, la segona millor xifra de la seva història.",
+   "panel": "Les rutes",
+   "rows": [
+    ["Rutes noves", "7"],
+    ["Edimburg", "Ryanair"],
+    ["Amsterdam", "Transavia"],
+    ["Vols a Orly", "4 setmanals"]
+   ]
+  }
+ ]
+}

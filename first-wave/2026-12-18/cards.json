@@ -1,0 +1,21 @@
+{
+ "date": "18 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aerolínies",
+   "title": "Vueling tornarà a volar entre Barcelona i Bastia l'estiu del 2027",
+   "lede": "La ruta amb Còrsega tindrà dos vols setmanals, els dimecres i els dissabtes, del 16 de juny a l'11 de setembre. La companyia ja l'havia operat l'estiu del 2022.",
+   "panel": "La ruta",
+   "rows": [["Destinació", "Bastia (BIA)"], ["Vols setmanals", "2"], ["Inici", "16 de juny"], ["Final", "11 de setembre"]]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Aeroports",
+   "title": "La Generalitat prepara 21 heliports d'emergència operatius les 24 hores",
+   "lede": "Aeroports de Catalunya ha tret a concurs per 459.000 euros la redacció dels projectes. Hi podran aterrar a qualsevol hora els helicòpters del SEM, els Bombers, els Mossos i els Agents Rurals.",
+   "panel": "La licitació",
+   "rows": [["Heliports", "21"], ["Base sense IVA", "459 mil euros"], ["Termini màxim", "20 mesos"], ["Lots", "5"]]
+  }
+ ]
+}

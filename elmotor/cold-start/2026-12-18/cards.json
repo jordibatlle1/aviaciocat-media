@@ -1,0 +1,19 @@
+{
+ "section": "Cold Start",
+ "date": "18 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Indústria",
+   "title": "Chery manté el pla de fabricar a Barcelona, però encara sense data",
+   "lede": "El grup xinès no concreta quan començarà a produir a la planta de la Zona Franca, on munta cotxes el seu soci Ebro. Omoda i Jaecoo preveuen superar les 40.000 matriculacions a Espanya aquest any.",
+   "panel": "Omoda i Jaecoo",
+   "rows": [
+    ["Vendes 11 mesos", "Més de 36.500"],
+    ["Previsió 2026", "Més de 40.000"],
+    ["Quota", "3,3%"],
+    ["Elèctrics 2027", "Omoda 5 i 4"]
+   ]
+  }
+ ]
+}

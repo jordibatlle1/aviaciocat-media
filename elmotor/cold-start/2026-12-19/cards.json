@@ -1,0 +1,19 @@
+{
+ "section": "Cold Start",
+ "date": "19 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Carreteres",
+   "title": "La Generalitat licita la variant de la C-26 a l'Espunyola",
+   "lede": "Les obres, d'11,2 milions d'euros, faran passar la carretera entre Berga i Solsona pel nord del poble, amb un traçat de 900 metres. Territori preveu començar-les el primer semestre del 2027.",
+   "panel": "La variant",
+   "rows": [
+    ["Pressupost", "11,2 milions €"],
+    ["Longitud", "900 metres"],
+    ["Viaducte", "80 metres"],
+    ["Termini", "16 mesos"]
+   ]
+  }
+ ]
+}

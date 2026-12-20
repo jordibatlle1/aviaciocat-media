@@ -1,0 +1,19 @@
+{
+ "section": "Cold Start",
+ "date": "20 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Mobilitat",
+   "title": "Comte d'Urgell reobre al trànsit entre Francesc Macià i Buenos Aires",
+   "lede": "Tallat des del febrer del 2025 per les obres de l'L8 d'FGC, el tram recupera dos carrils en sentit mar. Els autobusos 63, 67 i X1 tornen al recorregut d'abans.",
+   "panel": "El tram",
+   "rows": [
+    ["Reobertura", "20 de desembre"],
+    ["Tallat des de", "febrer del 2025"],
+    ["Carrils", "2, sentit mar"],
+    ["Autobusos", "63, 67 i X1"]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "section": "Cold Start",
+ "date": "21 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Carreteres",
+   "title": "Comencen les obres per eixamplar sis quilòmetres de l'Eix de Comiols",
+   "lede": "Els treballs, de 19,8 milions d'euros, ampliaran l'L-512 entre el Pont d'Alentorn i Vall-llebrera, a continuació de la variant d'Artesa de Segre. Duraran 18 mesos.",
+   "panel": "Eix de Comiols",
+   "rows": [
+    ["Inversió", "19,8 milions €"],
+    ["Tram", "6 km"],
+    ["Termini", "18 mesos"],
+    ["Amplada", "9 m, dos carrils"]
+   ]
+  }
+ ]
+}

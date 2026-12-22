@@ -4,10 +4,10 @@
   {
    "theme": "clar",
    "kicker": "Aerolínies",
-   "title": "Vuit dels deu vols addicionals d'Iberia Express arriben abans d'hora",
-   "lede": "La filial d'Iberia va fer deu vols extra entre Barcelona i Madrid del 15 al 17 de desembre. Els dos del dia 17 van arribar amb gairebé dues hores de retard.",
-   "panel": "Els vols",
-   "rows": [["Vols", "10"], ["Abans d'hora", "8"], ["Amb retard", "2"], ["Places", "Unes 2 mil"]]
+   "title": "Iberia Express suma vols especials entre Barcelona i Madrid",
+   "lede": "La filial d'Iberia va operar deu vols especials entre el 15 i el 17 de desembre. Vueling i Volotea també han obert vols a la ruta des dels problemes de l'AVE.",
+   "panel": "La ruta",
+   "rows": [["Vols especials", "10"], ["Dies", "Del 15 al 17"], ["Places", "Unes 2 mil"], ["Aerolínies", "4"]]
   }
  ]
 }

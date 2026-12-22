@@ -1,0 +1,31 @@
+{
+ "section": "Cold Start",
+ "date": "22 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Competició",
+   "title": "El RACC homenatja Carlos Sainz i Laia Sanz per la seva trajectòria",
+   "lede": "El club va celebrar dilluns la gala dels Premis RACC MotorSport, on també va destacar que vuit dels seus pilots han estat campions del món el 2026.",
+   "panel": "El palmarès",
+   "rows": [
+    [
+     "Títols de Sanz",
+     "20 mundials"
+    ],
+    [
+     "Dakars de Sainz",
+     "4 victòries"
+    ],
+    [
+     "Campions 2026",
+     "8 pilots RACC"
+    ],
+    [
+     "Total mundials",
+     "Més de 80"
+    ]
+   ]
+  }
+ ]
+}

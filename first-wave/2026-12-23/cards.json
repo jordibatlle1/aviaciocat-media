@@ -1,0 +1,13 @@
+{
+ "date": "23 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aerolínies",
+   "title": "Vuit dels deu vols addicionals d'Iberia Express arriben abans d'hora",
+   "lede": "La filial d'Iberia va fer deu vols extra entre Barcelona i Madrid del 15 al 17 de desembre. Els dos del dia 17 van arribar amb gairebé dues hores de retard.",
+   "panel": "Els vols",
+   "rows": [["Vols", "10"], ["Abans d'hora", "8"], ["Amb retard", "2"], ["Places", "Unes 2 mil"]]
+  }
+ ]
+}

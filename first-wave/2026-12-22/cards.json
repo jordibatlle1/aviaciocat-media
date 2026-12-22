@@ -1,0 +1,21 @@
+{
+ "date": "22 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aeroports",
+   "title": "Treball intenta desencallar avui la vaga de seguretat del Prat",
+   "lede": "El Departament d'Empresa i Treball reuneix aquesta tarda I-SEC i el sindicat CSIF, després que la represa de la vaga deixés cues de fins a dues hores a la T1.",
+   "panel": "La vaga",
+   "rows": [["Mediació avui", "A les 15 h"], ["Serveis mínims", "90%"], ["Vigilants", "Uns 600"], ["Vaga fins al", "7 de gener"]]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Aerolínies",
+   "title": "Vueling investiga un comandant que va negar l'embarcament a nou migrants",
+   "lede": "La companyia diu que el pilot va actuar pel seu compte i que el trasllat, de Tenerife a Màlaga, tenia totes les autoritzacions.",
+   "panel": "El cas",
+   "rows": [["Data", "15 de desembre"], ["Origen", "Tenerife"], ["Destinació", "Màlaga"], ["Migrants", "9"]]
+  }
+ ]
+}

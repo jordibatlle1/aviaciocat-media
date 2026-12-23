@@ -1,0 +1,31 @@
+{
+ "section": "Cold Start",
+ "date": "23 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Formació",
+   "title": "La UPC aprova deixar el campus d'FP d'automoció de Martorell",
+   "lede": "La societat que el gestiona està en causa legal de dissolució per pèrdues acumulades. La universitat garanteix el curs als alumnes i farà els tràmits amb el SOC per resoldre o cedir la concessió.",
+   "panel": "El campus",
+   "rows": [
+    [
+     "Estudiants",
+     "900"
+    ],
+    [
+     "Gestió UPC",
+     "Des del 2022"
+    ],
+    [
+     "Inactiu abans",
+     "7 anys"
+    ],
+    [
+     "Transició",
+     "Màxim 8 mesos"
+    ]
+   ]
+  }
+ ]
+}

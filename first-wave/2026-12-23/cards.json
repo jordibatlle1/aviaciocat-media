@@ -7,7 +7,49 @@
    "title": "Iberia Express suma vols especials entre Barcelona i Madrid",
    "lede": "La filial d'Iberia va operar deu vols especials entre el 15 i el 17 de desembre. Vueling i Volotea també han obert vols a la ruta des dels problemes de l'AVE.",
    "panel": "La ruta",
-   "rows": [["Vols especials", "10"], ["Dies", "Del 15 al 17"], ["Places", "Unes 2 mil"], ["Aerolínies", "4"]]
+   "rows": [
+    [
+     "Vols especials",
+     "10"
+    ],
+    [
+     "Dies",
+     "Del 15 al 17"
+    ],
+    [
+     "Places",
+     "Unes 2 mil"
+    ],
+    [
+     "Aerolínies",
+     "4"
+    ]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Aeroports",
+   "title": "Els vigilants dels filtres del Prat suspenen la vaga de Nadal",
+   "lede": "L'acord amb I-SEC, tancat dimarts a la nit amb la mediació de la Generalitat, deixa sense efecte les set jornades de vaga que quedaven fins al 7 de gener.",
+   "panel": "La vaga",
+   "rows": [
+    [
+     "Jornades",
+     "7 suspeses"
+    ],
+    [
+     "Sancions",
+     "8 a revisar"
+    ],
+    [
+     "Serveis mínims",
+     "90%"
+    ],
+    [
+     "Primer dia",
+     "4 de desembre"
+    ]
+   ]
   }
  ]
 }

@@ -1,0 +1,55 @@
+{
+ "date": "24 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aeroports",
+   "title": "AENA adjudica per 49,9 milions les obres de la T2 del Prat",
+   "lede": "Acciona i Temocsa tindran 20 mesos per renovar la facturació i la recollida d'equipatges de la T2A i les zones de sortides, arribades i filtres de seguretat de la T2B.",
+   "panel": "Les obres",
+   "rows": [
+    [
+     "Contracte",
+     "Fase IIB"
+    ],
+    [
+     "Termini",
+     "20 mesos"
+    ],
+    [
+     "Zones",
+     "T2A i T2B"
+    ],
+    [
+     "Pla de la T2",
+     "2027 a 2031"
+    ]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Aerolínies",
+   "title": "Level inclou el menjar a bord en totes les tarifes Economy",
+   "lede": "L'aerolínia de llarg radi amb base al Prat substitueix la tarifa Light, que no incloïa l'àpat, per la nova Basic. El canvi s'aplica als bitllets comprats al seu web des del 22 de desembre.",
+   "panel": "La tarifa",
+   "rows": [
+    [
+     "Nova tarifa",
+     "Basic"
+    ],
+    [
+     "Substitueix",
+     "Light"
+    ],
+    [
+     "Maleta de mà",
+     "Fins a 10 kg"
+    ],
+    [
+     "Des del",
+     "22 de desembre"
+    ]
+   ]
+  }
+ ]
+}

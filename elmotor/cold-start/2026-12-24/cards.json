@@ -1,0 +1,31 @@
+{
+ "section": "Cold Start",
+ "date": "24 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Trànsit",
+   "title": "Trànsit preveu que 460.000 vehicles surtin de l'àrea de Barcelona per Nadal",
+   "lede": "Les sortides es concentraran entre les 12.00 h del 24 de desembre i les 15.00 h del 25. Trànsit demana prudència després d'una setmana amb vuit morts a les carreteres catalanes.",
+   "panel": "Les festes",
+   "rows": [
+    [
+     "Sortides Nadal",
+     "460.000"
+    ],
+    [
+     "Sortides dia 31",
+     "410.000"
+    ],
+    [
+     "Agents Mossos",
+     "351"
+    ],
+    [
+     "Controls nit 31",
+     "73"
+    ]
+   ]
+  }
+ ]
+}

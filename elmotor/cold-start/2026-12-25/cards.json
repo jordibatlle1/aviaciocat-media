@@ -1,0 +1,31 @@
+{
+ "section": "Cold Start",
+ "date": "25 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Tràmits",
+   "title": "El ciberatac a la DGT atura les matriculacions a Catalunya",
+   "lede": "La DGT ha allargat els terminis de tots els seus tràmits i encara no ha anunciat quan es podrà tornar a matricular.",
+   "panel": "L'aturada",
+   "rows": [
+    [
+     "Avís de la DGT",
+     "21 de desembre"
+    ],
+    [
+     "Pròrroga des de",
+     "22 de desembre"
+    ],
+    [
+     "Permís caducat",
+     "Continua vàlid"
+    ],
+    [
+     "Deducció IRPF",
+     "Fins a 3.000 €"
+    ]
+   ]
+  }
+ ]
+}

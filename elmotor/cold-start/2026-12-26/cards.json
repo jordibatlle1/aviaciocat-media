@@ -1,0 +1,31 @@
+{
+ "section": "Cold Start",
+ "date": "26 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Mobilitat",
+   "title": "El taxi metropolità estrenarà al gener un suplement nocturn de 2 €",
+   "lede": "La Comissió de Preus de Catalunya ha validat les tarifes del 2027. El suplement s'aplicarà els divendres i dissabtes a la nit i les vigílies de festiu, de 22.00 h a 6.00 h.",
+   "panel": "Taxi 2027",
+   "rows": [
+    [
+     "Suplement nit",
+     "2 €"
+    ],
+    [
+     "Bandera",
+     "2,90 €"
+    ],
+    [
+     "Km tarifa 1",
+     "1,40 €"
+    ],
+    [
+     "Km tarifa 2",
+     "1,73 €"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "section": "Cold Start",
+ "date": "27 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Indústria",
+   "title": "Ebro estrena el tren per distribuir els cotxes que fabrica a Barcelona",
+   "lede": "El primer comboi es va carregar el 18 de desembre a la terminal de Can Tunis, al costat de la fàbrica de la Zona Franca, amb destinació a Madrid.",
+   "panel": "Ebro",
+   "rows": [
+    ["Primer tren", "18 de desembre"],
+    ["Terminal", "Can Tunis"],
+    ["Destinació", "Madrid"],
+    ["Llocs de feina", "Més de 2.000"]
+   ]
+  }
+ ]
+}

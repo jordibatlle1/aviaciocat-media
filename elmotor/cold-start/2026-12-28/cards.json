@@ -1,0 +1,19 @@
+{
+ "section": "Cold Start",
+ "date": "28 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Mobilitat",
+   "title": "Barcelona renuncia a soterrar la ronda de Dalt a Vall d'Hebron",
+   "lede": "L'Ajuntament i quatre associacions de veïns han pactat pantalles acústiques i una coberta lleugera en part del tram de 1,25 km, per on circulen uns 140.000 vehicles al dia.",
+   "panel": "El tram",
+   "rows": [
+    ["Longitud", "1,25 km"],
+    ["Vehicles al dia", "Uns 140.000"],
+    ["Pantalles", "Uns 500 m"],
+    ["Inici coberta", "Finals del 2028"]
+   ]
+  }
+ ]
+}

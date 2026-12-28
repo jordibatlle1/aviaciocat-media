@@ -1,0 +1,31 @@
+{
+ "date": "28 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aeroports",
+   "title": "El Prat viu avui el dia amb més vols de les festes",
+   "lede": "AENA preveu 1.038 operacions a l'aeroport aquest dilluns, la xifra més alta del període de Nadal. Entre el 18 de desembre i el 10 de gener n'hi ha programades 21.527.",
+   "panel": "Les festes",
+   "rows": [
+    ["Operacions avui", "1.038"],
+    ["Diumenge 27", "1.001"],
+    ["Total festes", "21.527"],
+    ["Increment", "25%"]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Aviació general",
+   "title": "Un sindicat de pilots demana accelerar la investigació de la Bonaigua",
+   "lede": "El Sindicat Lliure de Treballadors Aeris tem que la neu tapi proves de l'accident d'helicòpter en què van morir tres persones al port de la Bonaigua el 23 de desembre.",
+   "panel": "L'accident",
+   "rows": [
+    ["Data", "23 de desembre"],
+    ["Lloc", "Alt Àneu"],
+    ["Morts", "Tres"],
+    ["Operador", "Helitrans"]
+   ]
+  }
+ ]
+}

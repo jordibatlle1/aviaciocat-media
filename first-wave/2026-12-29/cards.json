@@ -1,0 +1,30 @@
+{
+ "date": "29 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aeroports",
+   "title": "Aeroports de Catalunya gestionarà l'aeròdrom de la Cerdanya durant 13 anys",
+   "lede": "La concessió permetrà invertir fins a 3,1 milions d'euros i inclou un heliport d'emergències operatiu les 24 hores.",
+   "panel": "La concessió",
+   "rows": [
+    [
+     "Durada",
+     "13 anys"
+    ],
+    [
+     "Pròrroga",
+     "2 anys"
+    ],
+    [
+     "Inversió màxima",
+     "3,1 M€"
+    ],
+    [
+     "Heliport",
+     "24 hores"
+    ]
+   ]
+  }
+ ]
+}

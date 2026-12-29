@@ -1,0 +1,31 @@
+{
+ "section": "Cold Start",
+ "date": "29 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Indústria",
+   "title": "CIE Automotive compra Zanini, fabricant català d'embellidors",
+   "lede": "El grup basc pagarà en efectiu una operació que valora l'empresa de Parets del Vallès en uns 230 milions d'euros, deute inclòs. Zanini té unes 1.800 persones a la plantilla.",
+   "panel": "L'operació",
+   "rows": [
+    [
+     "Valor empresa",
+     "230 milions €"
+    ],
+    [
+     "Plantilla",
+     "Unes 1.800"
+    ],
+    [
+     "Fàbriques",
+     "14"
+    ],
+    [
+     "Pagament",
+     "En efectiu"
+    ]
+   ]
+  }
+ ]
+}

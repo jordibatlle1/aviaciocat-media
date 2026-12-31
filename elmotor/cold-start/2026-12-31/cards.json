@@ -1,0 +1,19 @@
+{
+ "section": "Cold Start",
+ "date": "31 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Tràmits",
+   "title": "La DGT torna a matricular cotxes després del ciberatac",
+   "lede": "Les matriculacions es van reprendre entre dimarts i dimecres, començant pels expedients complets. El presumpte autor de l'atac, un jove de 21 anys detingut a Barcelona, és a presó provisional.",
+   "panel": "La represa",
+   "rows": [
+    ["Fet públic", "21 de desembre"],
+    ["Matriculacions", "Represa parcial"],
+    ["Detingut a", "Barcelona"],
+    ["Terminis DGT", "Allargats"]
+   ]
+  }
+ ]
+}

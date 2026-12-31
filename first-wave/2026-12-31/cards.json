@@ -1,0 +1,55 @@
+{
+ "date": "31 de desembre de 2026",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aeroports",
+   "title": "El Prat preveu 915 vols l'últim dia del 2026",
+   "lede": "AENA hi té programades 915 operacions per a avui i només Madrid-Barajas en té més. Vueling preveu més de 1.500 vols amb Barcelona entre el 31 de desembre i el 3 de gener.",
+   "panel": "Els vols",
+   "rows": [
+    [
+     "Avui al Prat",
+     "915"
+    ],
+    [
+     "Avui a Barajas",
+     "1.199"
+    ],
+    [
+     "Avui a l'Estat",
+     "5.258"
+    ],
+    [
+     "Vueling a BCN",
+     "+1.500"
+    ]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Aerolínies",
+   "title": "Chalair estrena demà els vols regulars d'Andorra-la Seu",
+   "lede": "L'aerolínia francesa pren el relleu d'Air Nostrum a l'aeroport de l'Alt Urgell. Comença amb Madrid i Palma i dissabte hi afegeix la ruta de París-Orly.",
+   "panel": "La ruta",
+   "rows": [
+    [
+     "Primer vol",
+     "1 de gener"
+    ],
+    [
+     "París-Orly",
+     "Des del dia 2"
+    ],
+    [
+     "Avió",
+     "ATR 42-500"
+    ],
+    [
+     "Preu des de",
+     "55 euros"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "section": "Cold Start",
+ "date": "1 de gener de 2027",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Mobilitat",
+   "title": "Molins de Rei estrena zona de baixes emissions i Lleida l'endureix",
+   "lede": "Els vehicles sense etiqueta ambiental de la DGT ja no poden circular pel centre de Molins de Rei els dies feiners, de 7.00 h a 20.00 h. A Lleida s'acaba la moratòria per a les furgonetes de repartiment.",
+   "panel": "Molins de Rei",
+   "rows": [
+    [
+     "Inici",
+     "1 de gener"
+    ],
+    [
+     "Horari feiner",
+     "7.00 a 20.00 h"
+    ],
+    [
+     "Multa",
+     "200 €"
+    ],
+    [
+     "Veïns ZBE",
+     "Moratòria 2 anys"
+    ]
+   ]
+  }
+ ]
+}

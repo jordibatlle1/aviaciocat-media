@@ -1,0 +1,18 @@
+{
+ "date": "1 de gener de 2027",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Aeroports",
+   "title": "Torna la vaga als filtres de seguretat del Prat",
+   "lede": "Els vigilants d'I-SEC han reprès les aturades l'1 de gener, amb cues puntuals als controls, i mantenen la vaga per al 5, el 6 i el 7 de gener.",
+   "panel": "La vaga",
+   "rows": [
+    ["Represa", "1 de gener"],
+    ["Última jornada", "7 de gener"],
+    ["Serveis mínims", "90%"],
+    ["Sancions", "8"]
+   ]
+  }
+ ]
+}

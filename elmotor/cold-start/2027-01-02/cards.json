@@ -1,0 +1,56 @@
+{
+ "section": "Cold Start",
+ "date": "2 de gener de 2027",
+ "cards": [
+  {
+   "theme": "clar",
+   "kicker": "Trànsit",
+   "title": "La nit de Cap d'Any tanca sense morts a les carreteres catalanes",
+   "lede": "Trànsit va comptar 16 accidents durant la nit, un 52% menys que un any abans, i cap ferit greu. Els Mossos van fer 1.919 proves d'alcoholèmia i van denunciar 103 conductors per alcohol.",
+   "panel": "La nit",
+   "rows": [
+    [
+     "Morts",
+     "Cap"
+    ],
+    [
+     "Accidents",
+     "16, un 52% menys"
+    ],
+    [
+     "Alcoholèmies",
+     "1.919 proves"
+    ],
+    [
+     "Denunciats",
+     "103 conductors"
+    ]
+   ]
+  },
+  {
+   "theme": "fosc",
+   "kicker": "Elèctrics",
+   "title": "Barcelona obre la primera electrolinera pública de recàrrega ultraràpida",
+   "lede": "L'estació, al passeig de la Vall d'Hebron, al costat de la ronda de Dalt, pot carregar dotze cotxes alhora amb punts de fins a 800 kW. La inversió pública ha estat de 2,2 milions d'euros.",
+   "panel": "L'estació",
+   "rows": [
+    [
+     "Places",
+     "12 alhora"
+    ],
+    [
+     "Per punt",
+     "Fins a 800 kW"
+    ],
+    [
+     "Capacitat màx.",
+     "300 cotxes/dia"
+    ],
+    [
+     "Inversió",
+     "2,2 milions €"
+    ]
+   ]
+  }
+ ]
+}
